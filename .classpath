@@ -2,5 +2,6 @@
 <classpath>
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
 	<classpathentry kind="src" path="day-01-thread-creation/src"/>
-	<classpathentry kind="output" path="day-01-thread-creation/bin"/>
+	<classpathentry kind="src" path="day-02-race-conditions/src"/>
+	<classpathentry kind="output" path="bin"/>
 </classpath>

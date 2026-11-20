@@ -3,5 +3,7 @@
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
 	<classpathentry kind="src" path="day-01-thread-creation/src"/>
 	<classpathentry kind="src" path="day-02-race-conditions/src"/>
+	<classpathentry kind="src" path="day-03-synchronization-locks/src"/>
+	<classpathentry kind="src" path="day-04-synchronized-blocks/src"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

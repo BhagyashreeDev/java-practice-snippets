@@ -62,9 +62,11 @@ public class SynchronizedBlockDemo {
 		
 		long startTime = System.currentTimeMillis();
 		
+		// Step 1: Dispatch both independent threads concurrently
 		visitThread.start();
 		orderThread.start();
 		
+		// Step 2: Synchronization barrier - wait for both worker threads to finish
 		try {
 			visitThread.join();
 			orderThread.join();
@@ -74,11 +76,9 @@ public class SynchronizedBlockDemo {
 		
 		long endTime = System.currentTimeMillis();
 		
-		// Step 3: Verify the results
+		// Step 3: Verify deterministic totals without lock contention
 		System.out.println("User Visits Recorded:     " + tracker.getUserVisits() + " (Expected: 50000)");
 		System.out.println("Order Placements Recorded: " + tracker.getOrderPlacements() + " (Expected: 50000)");
 		System.out.println("Total Execution Time:      " + (endTime - startTime) + " ms");
-		
-		
 	}
 }

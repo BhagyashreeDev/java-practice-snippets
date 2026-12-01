@@ -14,7 +14,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Shared mutable state, why `count++` fails at the bytecode level (Read-Modify-Write), the Lost Update problem, and non-deterministic execution.
 - **[Day 03: Synchronization & Intrinsic Locks (Mutex)](./day-03-synchronization-locks)**  
   Solving race conditions with `synchronized`, intrinsic monitor locks (`monitorenter`/`monitorexit`), memory visibility, and `BLOCKED` vs `WAITING` states.
-- **Day 04:** *(Coming up)* Synchronized Blocks vs Methods & Fine-Grained Object Level Locking.
+- **[Day 04: Synchronized Blocks & Fine-Grained Locking](./day-04-synchronized-blocks)**  
+  Critical section scoping, lock splitting with `private final Object` monitors, avoiding String literal locks, and eliminating unnecessary contention.
+- **Day 05:** *(Coming up)* Thread Communication (`wait`, `notify`, `notifyAll`) & Producer-Consumer.
 
 ---
 

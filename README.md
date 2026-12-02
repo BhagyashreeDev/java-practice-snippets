@@ -16,7 +16,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Solving race conditions with `synchronized`, intrinsic monitor locks (`monitorenter`/`monitorexit`), memory visibility, and `BLOCKED` vs `WAITING` states.
 - **[Day 04: Synchronized Blocks & Fine-Grained Locking](./day-04-synchronized-blocks)**  
   Critical section scoping, lock splitting with `private final Object` monitors, avoiding String literal locks, and eliminating unnecessary contention.
-- **Day 05:** *(Coming up)* Thread Communication (`wait`, `notify`, `notifyAll`) & Producer-Consumer.
+- **[Day 05: Inter-Thread Communication (`wait`, `notifyAll`)](./day-05-thread-communication)**  
+  Producer-Consumer coordination, `wait()` vs `sleep()`, why `wait()` belongs to `Object`, guarding against spurious wakeups with `while`, and `IllegalMonitorStateException`.
+- **Day 06:** *(Coming up)* `volatile` Keyword, CPU Caching & Memory Visibility.
 
 ---
 

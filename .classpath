@@ -6,5 +6,6 @@
 	<classpathentry kind="src" path="day-03-synchronization-locks/src"/>
 	<classpathentry kind="src" path="day-04-synchronized-blocks/src"/>
 	<classpathentry kind="src" path="day-05-thread-communication/src"/>
+	<classpathentry kind="src" path="day-06-volatile-visibility/src"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

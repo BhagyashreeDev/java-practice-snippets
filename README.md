@@ -18,7 +18,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Critical section scoping, lock splitting with `private final Object` monitors, avoiding String literal locks, and eliminating unnecessary contention.
 - **[Day 05: Inter-Thread Communication (`wait`, `notifyAll`)](./day-05-thread-communication)**  
   Producer-Consumer coordination, `wait()` vs `sleep()`, why `wait()` belongs to `Object`, guarding against spurious wakeups with `while`, and `IllegalMonitorStateException`.
-- **Day 06:** *(Coming up)* `volatile` Keyword, CPU Caching & Memory Visibility.
+- **[Day 06: The `volatile` Keyword & Memory Visibility](./day-06-volatile-visibility)**  
+  CPU caching vs main memory (RAM), graceful shutdown flags, why `volatile` fixes visibility but not `count++` atomicity, and `Thread` Heap object vs private Stack.
+- **Day 07:** *(Coming up)* Lock-Free Concurrency with `AtomicInteger` (CAS) & `ReentrantLock`.
 
 ---
 

@@ -20,7 +20,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Producer-Consumer coordination, `wait()` vs `sleep()`, why `wait()` belongs to `Object`, guarding against spurious wakeups with `while`, and `IllegalMonitorStateException`.
 - **[Day 06: The `volatile` Keyword & Memory Visibility](./day-06-volatile-visibility)**  
   CPU caching vs main memory (RAM), graceful shutdown flags, why `volatile` fixes visibility but not `count++` atomicity, and `Thread` Heap object vs private Stack.
-- **Day 07:** *(Coming up)* Lock-Free Concurrency with `AtomicInteger` (CAS) & `ReentrantLock`.
+- **[Day 07: Lock-Free Concurrency with `AtomicInteger` & CAS](./day-07-atomic-cas)**  
+  Why `volatile` fails on `count++`, hardware Compare-And-Swap (CAS), optimistic vs pessimistic locking, and avoiding `get()` + `set()` race traps.
+- **Day 08:** *(Coming up)* Thread Pools & `ExecutorService` (Industry-Standard Thread Management).
 
 ---
 

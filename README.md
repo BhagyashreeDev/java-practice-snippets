@@ -22,7 +22,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   CPU caching vs main memory (RAM), graceful shutdown flags, why `volatile` fixes visibility but not `count++` atomicity, and `Thread` Heap object vs private Stack.
 - **[Day 07: Lock-Free Concurrency with `AtomicInteger` & CAS](./day-07-atomic-cas)**  
   Why `volatile` fails on `count++`, hardware Compare-And-Swap (CAS), optimistic vs pessimistic locking, and avoiding `get()` + `set()` race traps.
-- **Day 08:** *(Coming up)* Thread Pools & `ExecutorService` (Industry-Standard Thread Management).
+- **[Day 08: Thread Pools, `ExecutorService`, `Callable` & `Future`](./day-08-executor-service)**  
+  Thread reuse with `newFixedThreadPool`, why `new Thread()` doesn't scale, `Runnable` vs `Callable`, `Future.get()`, and `shutdown()` vs `shutdownNow()`.
+- **Day 09:** *(Coming up — Phase 2)* Lambdas & Functional Interfaces (`Predicate`, `Function`, `Consumer`, `Supplier`).
 
 ---
 

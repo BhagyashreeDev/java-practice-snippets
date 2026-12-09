@@ -24,7 +24,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Why `volatile` fails on `count++`, hardware Compare-And-Swap (CAS), optimistic vs pessimistic locking, and avoiding `get()` + `set()` race traps.
 - **[Day 08: Thread Pools, `ExecutorService`, `Callable` & `Future`](./day-08-executor-service)**  
   Thread reuse with `newFixedThreadPool`, why `new Thread()` doesn't scale, `Runnable` vs `Callable`, `Future.get()`, and `shutdown()` vs `shutdownNow()`.
-- **Day 09:** *(Coming up — Phase 2)* Lambdas & Functional Interfaces (`Predicate`, `Function`, `Consumer`, `Supplier`).
+- **[Day 09: Functional Interfaces & Lambdas](./day-09-functional-interfaces)**  
+  `@FunctionalInterface`, lambda syntax, and the 4 core `java.util.function` interfaces (`Predicate`, `Function`, `Consumer`, `Supplier`).
+- **Day 10:** *(Coming up)* Java Streams API (`filter`, `map`, `collect`).
 
 ---
 

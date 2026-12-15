@@ -26,7 +26,9 @@ Every day has its own folder with clean code written line-by-line and a crisp re
   Thread reuse with `newFixedThreadPool`, why `new Thread()` doesn't scale, `Runnable` vs `Callable`, `Future.get()`, and `shutdown()` vs `shutdownNow()`.
 - **[Day 09: Functional Interfaces & Lambdas](./day-09-functional-interfaces)**  
   `@FunctionalInterface`, lambda syntax, and the 4 core `java.util.function` interfaces (`Predicate`, `Function`, `Consumer`, `Supplier`).
-- **Day 10:** *(Coming up)* Java Streams API (`filter`, `map`, `collect`).
+- **[Day 10: Java Streams API](./day-10-streams-api)**  
+  `filter`, `map`, `sorted`, `collect`, lazy intermediate vs terminal operations, and stream immutability.
+- **Day 11:** *(Coming up)* `Optional` & Avoiding `NullPointerException`.
 
 ---
 
